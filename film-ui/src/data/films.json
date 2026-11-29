@@ -33,12 +33,12 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.0,
+    "tmdb_rating": 7.5,
     "runtime": 113,
     "genres": [
       "Drama"
     ],
-    "poster_url": "https://image.tmdb.org/t/p/w500/oJIHrrxje5mepU5dWF9KyhdNXC2.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/31p2KsDhGPHf3ij2zZ4pwBwPywZ.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/original/q1C0z8zju0dLRpneBJo455HSfWz.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=WauSXyYPUi0",
     "overview": "The unforgettable, striking, and emotionally raw story of Eddie, a young bodybuilder struggling to define himself in a community with limited opportunity. Eddie lives under the intense influence of his deeply codependent mother while grappling with gay sexual desires that clash with the rigid religious beliefs that shape his world. Convince that his only path forward is through perfecting the body God gave him, Eddie pursues bodybuilding with an obsessive devotion that ultimately forces him to questions of identity, masculinity, and faith.",
@@ -91,7 +91,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.571,
+    "tmdb_rating": 7.576,
     "runtime": 92,
     "genres": [
       "Comedy",
@@ -330,7 +330,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.337,
+    "tmdb_rating": 7.34,
     "runtime": 101,
     "genres": [
       "Documentary"
@@ -403,7 +403,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 6.974,
+    "tmdb_rating": 7.0,
     "runtime": 117,
     "genres": [
       "Comedy",
@@ -414,7 +414,7 @@
     "backdrop_url": "https://image.tmdb.org/t/p/original/ucRD8UUr5tllltg3ZTWoXOyPXyJ.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=yGLF5g7pYsc",
     "overview": "Manchester, 1976. Tony Wilson is an ambitious but frustrated local TV news reporter looking for a way to make his mark. After witnessing a life-changing concert by a band known as the Sex Pistols, he persuades his station to televise one of their performances, and soon Manchester's punk groups are clamoring for him to manage them. Riding the wave of a musical revolution, Wilson and his friends create the legendary Factory Records label and The Hacienda club.",
-    "release_date": "2002-02-13",
+    "release_date": "2002-04-05",
     "director": "Michael Winterbottom",
     "cast": [
       "Steve Coogan",
@@ -564,6 +564,7 @@
           "HBO Max Amazon Channel",
           "Peacock Premium",
           "Britbox Apple TV channel",
+          "Criterion Channel",
           "HBO Max",
           "Peacock Premium Plus",
           "Shout! Factory Amazon Channel"
@@ -575,6 +576,7 @@
         "providers": [
           "Amazon Prime Video",
           "Crave",
+          "Criterion Channel",
           "Britbox Apple TV channel",
           "Amazon Prime Video with Ads"
         ],
@@ -597,7 +599,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.938,
+    "tmdb_rating": 6.9,
     "runtime": 117,
     "genres": [
       "Drama",
@@ -652,7 +654,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 6.866,
+    "tmdb_rating": 6.864,
     "runtime": 125,
     "genres": [
       "Drama",
@@ -727,7 +729,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.54,
+    "tmdb_rating": 6.539,
     "runtime": 75,
     "genres": [
       "Animation",
@@ -788,7 +790,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.996,
+    "tmdb_rating": 7.995,
     "runtime": 122,
     "genres": [
       "Drama"
@@ -848,7 +850,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.996,
+    "tmdb_rating": 7.995,
     "runtime": 122,
     "genres": [
       "Drama"
@@ -910,7 +912,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.749,
+    "tmdb_rating": 7.75,
     "runtime": 127,
     "genres": [
       "Drama",
@@ -1137,7 +1139,7 @@
     "year": "N/A",
     "suggested_by": "",
     "notes": "Animation - Comedy Recommendation",
-    "tmdb_id": 552339,
+    "tmdb_id": 438455,
     "not_found_on_tmdb": false,
     "availability": {
       "GB": {
@@ -1146,38 +1148,52 @@
         "free_any": false
       },
       "US": {
-        "providers": [],
-        "prime": false,
-        "free_any": false
+        "providers": [
+          "ViX Premium Amazon Channel",
+          "The CW",
+          "Hoopla"
+        ],
+        "prime": true,
+        "free_any": true
       },
       "CA": {
-        "providers": [],
+        "providers": [
+          "Hoopla"
+        ],
         "prime": false,
-        "free_any": false
+        "free_any": true
       },
       "AU": {
-        "providers": [],
+        "providers": [
+          "Hoopla"
+        ],
         "prime": false,
-        "free_any": false
+        "free_any": true
       },
       "NZ": {
-        "providers": [],
+        "providers": [
+          "Hoopla"
+        ],
         "prime": false,
-        "free_any": false
+        "free_any": true
       }
     },
-    "tmdb_rating": 0.0,
-    "runtime": 5,
+    "tmdb_rating": 5.4,
+    "runtime": 86,
     "genres": [
-      "Animation"
+      "Action"
     ],
-    "poster_url": "https://image.tmdb.org/t/p/w500/q3AIw1ICBebEU1zVj33E9GbXka6.jpg",
-    "backdrop_url": null,
-    "trailer_url": null,
-    "overview": "A hand-drawn animation of the Chinese folktale \u201cHouyi Shoots Down the Suns.\u201d",
-    "release_date": "1963-01-01",
-    "director": "Chen Yao-chi",
-    "cast": []
+    "poster_url": "https://image.tmdb.org/t/p/w500/x59nM0V4T0fRVtorpAv2zxgjzZg.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/original/9kxEuXr6FJOZNty5KKwnaitHVDk.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=pXSJKllkuk4",
+    "overview": "Archer champion Lauren Pierce escapes a corrupt juvenile correctional facility with Rebecca, a fierce but alluring inmate. Together they must survive a desperate warden who is bow-hunting his prey to make sure his secret stays buried",
+    "release_date": "2017-03-11",
+    "director": "Valerie Weiss",
+    "cast": [
+      "Bailey Noble",
+      "Jeanine Mason",
+      "Michael Grant Terry"
+    ]
   },
   {
     "title": "Arjun Sen Jaw Surgery",
@@ -1244,7 +1260,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.298,
+    "tmdb_rating": 6.299,
     "runtime": 92,
     "genres": [
       "Fantasy",
@@ -1302,7 +1318,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.423,
+    "tmdb_rating": 7.424,
     "runtime": 113,
     "genres": [
       "Comedy",
@@ -1371,7 +1387,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.49,
+    "tmdb_rating": 7.492,
     "runtime": 165,
     "genres": [
       "Drama"
@@ -1495,7 +1511,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.478,
+    "tmdb_rating": 7.479,
     "runtime": 159,
     "genres": [
       "Drama",
@@ -1732,7 +1748,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.8,
+    "tmdb_rating": 6.774,
     "runtime": 123,
     "genres": [
       "Drama",
@@ -1793,7 +1809,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.62,
+    "tmdb_rating": 7.618,
     "runtime": 109,
     "genres": [
       "Science Fiction",
@@ -1916,7 +1932,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.359,
+    "tmdb_rating": 7.362,
     "runtime": 92,
     "genres": [
       "Comedy"
@@ -1971,7 +1987,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.4,
+    "tmdb_rating": 7.416,
     "runtime": 104,
     "genres": [
       "Comedy",
@@ -2188,7 +2204,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.346,
+    "tmdb_rating": 7.357,
     "runtime": 106,
     "genres": [
       "Crime",
@@ -2255,7 +2271,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.574,
+    "tmdb_rating": 7.566,
     "runtime": 103,
     "genres": [
       "Romance",
@@ -2324,7 +2340,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.2,
+    "tmdb_rating": 6.239,
     "runtime": 133,
     "genres": [
       "Drama",
@@ -2464,7 +2480,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.8,
+    "tmdb_rating": 7.848,
     "runtime": 98,
     "genres": [
       "Crime",
@@ -2517,7 +2533,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.197,
+    "tmdb_rating": 7.199,
     "runtime": 118,
     "genres": [
       "Adventure",
@@ -2871,7 +2887,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.118,
+    "tmdb_rating": 8.119,
     "runtime": 117,
     "genres": [
       "Drama",
@@ -3000,7 +3016,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.6,
+    "tmdb_rating": 7.569,
     "runtime": 107,
     "genres": [
       "Science Fiction",
@@ -3069,7 +3085,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.4,
+    "tmdb_rating": 7.357,
     "runtime": 117,
     "genres": [
       "Crime",
@@ -3190,7 +3206,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 6.781,
+    "tmdb_rating": 6.8,
     "runtime": 157,
     "genres": [
       "Adventure",
@@ -3256,7 +3272,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 6.896,
+    "tmdb_rating": 6.897,
     "runtime": 113,
     "genres": [
       "Drama",
@@ -3351,6 +3367,7 @@
       "GB": {
         "providers": [
           "Amazon Prime Video",
+          "Disney Plus",
           "MUBI",
           "MUBI Amazon Channel",
           "Amazon Prime Video with Ads"
@@ -3386,7 +3403,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.8,
+    "tmdb_rating": 6.809,
     "runtime": 100,
     "genres": [
       "Comedy",
@@ -3592,7 +3609,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.906,
+    "tmdb_rating": 7.9,
     "runtime": 95,
     "genres": [
       "Animation",
@@ -3662,7 +3679,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 6.4,
+    "tmdb_rating": 6.364,
     "runtime": 115,
     "genres": [
       "Crime",
@@ -3931,7 +3948,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.725,
+    "tmdb_rating": 7.722,
     "runtime": 82,
     "genres": [
       "Documentary"
@@ -4041,7 +4058,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.881,
+    "tmdb_rating": 7.883,
     "runtime": 86,
     "genres": [
       "Documentary",
@@ -4111,7 +4128,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.813,
+    "tmdb_rating": 7.814,
     "runtime": 138,
     "genres": [
       "Crime",
@@ -4149,6 +4166,7 @@
       },
       "US": {
         "providers": [
+          "fuboTV",
           "Lionsgate+ Amazon Channel"
         ],
         "prime": true,
@@ -4422,7 +4440,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.069,
+    "tmdb_rating": 7.07,
     "runtime": 119,
     "genres": [
       "Adventure",
@@ -4488,7 +4506,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.758,
+    "tmdb_rating": 7.759,
     "runtime": 94,
     "genres": [
       "Comedy"
@@ -4557,7 +4575,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 5.9,
+    "tmdb_rating": 5.906,
     "runtime": 98,
     "genres": [
       "Thriller",
@@ -4728,7 +4746,7 @@
       "Science Fiction"
     ],
     "poster_url": "https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/original/gqrnQA6Xppdl8vIb2eJc58VC1tW.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/original/uT895WNwm0aIJRtGizcQhrejWUo.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=aXlfsF_lb0Y",
     "overview": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
     "release_date": "2015-05-13",
@@ -4781,7 +4799,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.72,
+    "tmdb_rating": 7.721,
     "runtime": 189,
     "genres": [
       "Drama"
@@ -4854,7 +4872,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.375,
+    "tmdb_rating": 7.374,
     "runtime": 94,
     "genres": [
       "Documentary"
@@ -4916,7 +4934,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.549,
+    "tmdb_rating": 7.55,
     "runtime": 138,
     "genres": [
       "Drama"
@@ -4980,7 +4998,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.213,
+    "tmdb_rating": 7.212,
     "runtime": 138,
     "genres": [
       "Adventure",
@@ -5181,7 +5199,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.518,
+    "tmdb_rating": 7.517,
     "runtime": 128,
     "genres": [
       "Drama",
@@ -5299,7 +5317,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.044,
+    "tmdb_rating": 7.043,
     "runtime": 119,
     "genres": [
       "Crime",
@@ -5364,7 +5382,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.436,
+    "tmdb_rating": 6.438,
     "runtime": 104,
     "genres": [
       "Comedy"
@@ -5514,7 +5532,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.158,
+    "tmdb_rating": 7.16,
     "runtime": 108,
     "genres": [
       "Drama"
@@ -5551,7 +5569,9 @@
       },
       "US": {
         "providers": [
+          "fuboTV",
           "HBO Max Amazon Channel",
+          "TCM",
           "TNT",
           "TBS",
           "tru TV",
@@ -5589,7 +5609,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.6,
+    "tmdb_rating": 7.58,
     "runtime": 102,
     "genres": [
       "Adventure",
@@ -5663,7 +5683,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.08,
+    "tmdb_rating": 8.083,
     "runtime": 145,
     "genres": [
       "Drama"
@@ -5726,7 +5746,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.8,
+    "tmdb_rating": 7.826,
     "runtime": 124,
     "genres": [
       "Drama"
@@ -5763,6 +5783,7 @@
           "fuboTV",
           "MGM+ Amazon Channel",
           "Philo",
+          "MGM Plus Roku Premium Channel",
           "MGM Plus",
           "Kanopy",
           "Fawesome"
@@ -5793,7 +5814,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.746,
+    "tmdb_rating": 7.745,
     "runtime": 120,
     "genres": [
       "Drama",
@@ -5864,7 +5885,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.477,
+    "tmdb_rating": 7.476,
     "runtime": 89,
     "genres": [
       "Action",
@@ -5876,7 +5897,7 @@
     "trailer_url": null,
     "overview": "Michael and Sara wed, but the happiness is short-lived when the Feds apprehend her for the murder of Michael's mother, Christina. Once a hit is ordered on Sara, the team reunite to break out the increasingly vulnerable target.",
     "release_date": "2009-09-10",
-    "director": "Kevin Hooks",
+    "director": "Brad Turner",
     "cast": [
       "Wentworth Miller",
       "Sarah Wayne Callies",
@@ -6025,7 +6046,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.007,
+    "tmdb_rating": 8.006,
     "runtime": 102,
     "genres": [
       "Drama"
@@ -6172,7 +6193,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.614,
+    "tmdb_rating": 7.6,
     "runtime": 135,
     "genres": [
       "Drama"
@@ -6358,7 +6379,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.57,
+    "tmdb_rating": 8.571,
     "runtime": 195,
     "genres": [
       "Drama",
@@ -6417,7 +6438,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.003,
+    "tmdb_rating": 7.004,
     "runtime": 89,
     "genres": [
       "Crime",
@@ -6479,7 +6500,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.099,
+    "tmdb_rating": 7.1,
     "runtime": 127,
     "genres": [
       "Comedy",
@@ -6647,7 +6668,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.799,
+    "tmdb_rating": 7.801,
     "runtime": 103,
     "genres": [
       "Drama"
@@ -6718,7 +6739,7 @@
       "Science Fiction"
     ],
     "poster_url": "https://image.tmdb.org/t/p/w500/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/original/4qCqAdHcNKeAHcK8tJ8wNJZa9cx.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/original/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=i-vsILeJ8_8",
     "overview": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
     "release_date": "1977-05-25",
@@ -6878,7 +6899,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.427,
+    "tmdb_rating": 7.431,
     "runtime": 100,
     "genres": [
       "Drama",
@@ -7041,7 +7062,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.465,
+    "tmdb_rating": 7.464,
     "runtime": 114,
     "genres": [
       "Drama",
@@ -7105,7 +7126,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.3,
+    "tmdb_rating": 7.256,
     "runtime": 118,
     "genres": [
       "Comedy",
@@ -7135,7 +7156,8 @@
       "GB": {
         "providers": [
           "Sundance Now Amazon Channel",
-          "Lionsgate+ Amazon Channel"
+          "Lionsgate+ Amazon Channel",
+          "Fifty cent Action Amazon Channel"
         ],
         "prime": true,
         "free_any": true
@@ -7172,7 +7194,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.376,
+    "tmdb_rating": 7.377,
     "runtime": 116,
     "genres": [
       "Drama"
@@ -7239,7 +7261,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.3,
+    "tmdb_rating": 7.292,
     "runtime": 109,
     "genres": [
       "Action",
@@ -7327,9 +7349,11 @@
         "free_any": true
       },
       "US": {
-        "providers": [],
+        "providers": [
+          "Philo"
+        ],
         "prime": false,
-        "free_any": false
+        "free_any": true
       },
       "CA": {
         "providers": [],
@@ -7409,7 +7433,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.7,
+    "tmdb_rating": 7.665,
     "runtime": 135,
     "genres": [
       "Drama",
@@ -7470,7 +7494,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.761,
+    "tmdb_rating": 7.762,
     "runtime": 109,
     "genres": [
       "Drama",
@@ -7497,12 +7521,9 @@
     "not_found_on_tmdb": false,
     "availability": {
       "GB": {
-        "providers": [
-          "Amazon Prime Video",
-          "Amazon Prime Video with Ads"
-        ],
-        "prime": true,
-        "free_any": true
+        "providers": [],
+        "prime": false,
+        "free_any": false
       },
       "US": {
         "providers": [
@@ -7536,7 +7557,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.092,
+    "tmdb_rating": 7.094,
     "runtime": 137,
     "genres": [
       "Drama"
@@ -7596,7 +7617,6 @@
           "Peacock Premium Plus",
           "Midnight Pulp Amazon Channel",
           "Bloodstream",
-          "Chilling",
           "Sony Pictures Core Amazon Channel",
           "JustWatch TV Free",
           "Kanopy",
@@ -7651,13 +7671,12 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.6,
+    "tmdb_rating": 7.601,
     "runtime": 96,
     "genres": [
-      "Horror",
-      "Science Fiction"
+      "Horror"
     ],
-    "poster_url": "https://image.tmdb.org/t/p/w500/rb2NWyb008u1EcKCOyXs2Nmj0ra.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cnVAhFo8S8tVQL91RKmK53ZoXUD.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/original/5KtmBSqFtHY3I9t8lgH27Mc0bqY.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=DIuI6T48Sj0",
     "overview": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
@@ -7707,7 +7726,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.359,
+    "tmdb_rating": 7.363,
     "runtime": 120,
     "genres": [
       "Drama",
@@ -7776,7 +7795,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.381,
+    "tmdb_rating": 7.384,
     "runtime": 82,
     "genres": [
       "Fantasy",
@@ -7844,7 +7863,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.156,
+    "tmdb_rating": 7.158,
     "runtime": 137,
     "genres": [
       "Action",
@@ -7969,7 +7988,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.11,
+    "tmdb_rating": 8.111,
     "runtime": 110,
     "genres": [
       "Documentary"
@@ -8126,7 +8145,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.379,
+    "tmdb_rating": 7.38,
     "runtime": 121,
     "genres": [
       "Drama"
@@ -8185,7 +8204,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.445,
+    "tmdb_rating": 7.4,
     "runtime": 171,
     "genres": [
       "Drama",
@@ -8566,7 +8585,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.597,
+    "tmdb_rating": 7.598,
     "runtime": 130,
     "genres": [
       "Drama",
@@ -8699,7 +8718,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.486,
+    "tmdb_rating": 7.488,
     "runtime": 102,
     "genres": [
       "Drama",
@@ -8888,7 +8907,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.958,
+    "tmdb_rating": 7.957,
     "runtime": 94,
     "genres": [
       "Drama",
@@ -8953,7 +8972,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.913,
+    "tmdb_rating": 7.9,
     "runtime": 130,
     "genres": [
       "Western"
@@ -9006,7 +9025,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.1,
+    "tmdb_rating": 7.13,
     "runtime": 111,
     "genres": [
       "Drama",
@@ -9081,7 +9100,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.898,
+    "tmdb_rating": 7.9,
     "runtime": 132,
     "genres": [
       "Action",
@@ -9140,7 +9159,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.464,
+    "tmdb_rating": 7.462,
     "runtime": 101,
     "genres": [
       "Animation",
@@ -9212,7 +9231,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.608,
+    "tmdb_rating": 6.609,
     "runtime": 114,
     "genres": [
       "Comedy",
@@ -9265,16 +9284,20 @@
       "AU": {
         "providers": [
           "Foxtel Now",
+          "MUBI",
+          "MUBI Amazon Channel",
           "Beamafilm"
         ],
-        "prime": false,
+        "prime": true,
         "free_any": true
       },
       "NZ": {
         "providers": [
+          "MUBI",
+          "MUBI Amazon Channel",
           "Beamafilm"
         ],
-        "prime": false,
+        "prime": true,
         "free_any": true
       }
     },
@@ -9400,7 +9423,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.479,
+    "tmdb_rating": 7.48,
     "runtime": 112,
     "genres": [
       "Science Fiction"
@@ -9468,7 +9491,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.479,
+    "tmdb_rating": 7.48,
     "runtime": 112,
     "genres": [
       "Science Fiction"
