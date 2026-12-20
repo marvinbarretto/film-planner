@@ -91,7 +91,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.577,
+    "tmdb_rating": 7.58,
     "runtime": 92,
     "genres": [
       "Comedy",
@@ -205,7 +205,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.617,
+    "tmdb_rating": 7.616,
     "runtime": 129,
     "genres": [
       "Science Fiction",
@@ -257,11 +257,9 @@
         "free_any": true
       },
       "NZ": {
-        "providers": [
-          "Neon TV"
-        ],
+        "providers": [],
         "prime": false,
-        "free_any": true
+        "free_any": false
       }
     },
     "tmdb_rating": 7.927,
@@ -330,7 +328,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.344,
+    "tmdb_rating": 7.354,
     "runtime": 101,
     "genres": [
       "Documentary"
@@ -398,7 +396,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 6.968,
+    "tmdb_rating": 6.972,
     "runtime": 117,
     "genres": [
       "Comedy",
@@ -465,7 +463,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.164,
+    "tmdb_rating": 8.2,
     "runtime": 137,
     "genres": [
       "Science Fiction",
@@ -521,7 +519,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.548,
+    "tmdb_rating": 7.549,
     "runtime": 155,
     "genres": [
       "Crime",
@@ -592,7 +590,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.933,
+    "tmdb_rating": 6.932,
     "runtime": 117,
     "genres": [
       "Drama",
@@ -722,7 +720,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.55,
+    "tmdb_rating": 6.548,
     "runtime": 75,
     "genres": [
       "Animation",
@@ -785,7 +783,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.995,
+    "tmdb_rating": 7.996,
     "runtime": 122,
     "genres": [
       "Drama"
@@ -847,7 +845,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.995,
+    "tmdb_rating": 7.996,
     "runtime": 122,
     "genres": [
       "Drama"
@@ -912,7 +910,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.751,
+    "tmdb_rating": 7.753,
     "runtime": 127,
     "genres": [
       "Drama",
@@ -989,7 +987,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.627,
+    "tmdb_rating": 7.628,
     "runtime": 117,
     "genres": [
       "Drama"
@@ -1052,7 +1050,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.254,
+    "tmdb_rating": 8.253,
     "runtime": 147,
     "genres": [
       "Drama",
@@ -1116,7 +1114,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.254,
+    "tmdb_rating": 8.253,
     "runtime": 147,
     "genres": [
       "Drama",
@@ -1178,7 +1176,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 5.4,
+    "tmdb_rating": 5.412,
     "runtime": 86,
     "genres": [
       "Action"
@@ -1257,7 +1255,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.3,
+    "tmdb_rating": 6.301,
     "runtime": 92,
     "genres": [
       "Fantasy",
@@ -1298,11 +1296,9 @@
         "free_any": true
       },
       "CA": {
-        "providers": [
-          "Criterion Channel"
-        ],
+        "providers": [],
         "prime": false,
-        "free_any": true
+        "free_any": false
       },
       "AU": {
         "providers": [],
@@ -1315,7 +1311,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.43,
+    "tmdb_rating": 7.4,
     "runtime": 113,
     "genres": [
       "Comedy",
@@ -1429,7 +1425,6 @@
       },
       "AU": {
         "providers": [
-          "Disney Plus",
           "Rialto Amazon Channel"
         ],
         "prime": true,
@@ -1437,14 +1432,13 @@
       },
       "NZ": {
         "providers": [
-          "Disney Plus",
           "Rialto Amazon Channel"
         ],
         "prime": true,
         "free_any": true
       }
     },
-    "tmdb_rating": 7.7,
+    "tmdb_rating": 7.653,
     "runtime": 143,
     "genres": [
       "Comedy",
@@ -1506,7 +1500,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.483,
+    "tmdb_rating": 7.486,
     "runtime": 159,
     "genres": [
       "Drama",
@@ -1568,7 +1562,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.777,
+    "tmdb_rating": 7.8,
     "runtime": 134,
     "genres": [
       "Drama",
@@ -1634,7 +1628,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 5.955,
+    "tmdb_rating": 5.957,
     "runtime": 83,
     "genres": [
       "Action",
@@ -1743,7 +1737,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.771,
+    "tmdb_rating": 6.8,
     "runtime": 123,
     "genres": [
       "Drama",
@@ -1771,9 +1765,9 @@
     "availability": {
       "GB": {
         "providers": [
+          "BBC iPlayer",
           "MUBI",
-          "MUBI Amazon Channel",
-          "BBC iPlayer"
+          "MUBI Amazon Channel"
         ],
         "prime": true,
         "free_any": true
@@ -1804,7 +1798,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.6,
+    "tmdb_rating": 7.62,
     "runtime": 109,
     "genres": [
       "Science Fiction",
@@ -1927,7 +1921,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.364,
+    "tmdb_rating": 7.365,
     "runtime": 92,
     "genres": [
       "Comedy"
@@ -2199,7 +2193,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.364,
+    "tmdb_rating": 7.37,
     "runtime": 106,
     "genres": [
       "Crime",
@@ -2223,29 +2217,39 @@
     "year": "N/A",
     "suggested_by": "",
     "notes": "",
-    "tmdb_id": 1596275,
+    "tmdb_id": 64690,
     "not_found_on_tmdb": false,
     "availability": {
       "GB": {
         "providers": [
           "Amazon Prime Video",
-          "Amazon Prime Video with Ads"
+          "HBO Max Amazon Channel",
+          "Icon Film Amazon Channel",
+          "Sundance Now Amazon Channel",
+          "Amazon Prime Video with Ads",
+          "ITVX Premium",
+          "HBO Max"
         ],
         "prime": true,
         "free_any": true
       },
       "US": {
         "providers": [
-          "Amazon Prime Video",
-          "Amazon Prime Video with Ads"
+          "aha"
         ],
-        "prime": true,
+        "prime": false,
         "free_any": true
       },
       "CA": {
         "providers": [
           "Amazon Prime Video",
-          "Amazon Prime Video with Ads"
+          "Paramount Plus",
+          "Paramount+ Amazon Channel",
+          "aha",
+          "Amazon Prime Video with Ads",
+          "Paramount Plus Premium",
+          "Paramount Plus Basic with Ads",
+          "Crave Amazon Channel"
         ],
         "prime": true,
         "free_any": true
@@ -2253,35 +2257,39 @@
       "AU": {
         "providers": [
           "Amazon Prime Video",
-          "Amazon Prime Video with Ads"
+          "Amazon Prime Video with Ads",
+          "Beamafilm"
         ],
         "prime": true,
         "free_any": true
       },
       "NZ": {
         "providers": [
-          "Amazon Prime Video"
+          "Amazon Prime Video",
+          "Neon TV",
+          "Beamafilm"
         ],
         "prime": true,
         "free_any": true
       }
     },
-    "tmdb_rating": 7.5,
-    "runtime": 103,
+    "tmdb_rating": 7.582,
+    "runtime": 100,
     "genres": [
-      "Romance",
-      "Thriller"
+      "Drama",
+      "Thriller",
+      "Crime"
     ],
-    "poster_url": "https://image.tmdb.org/t/p/w500/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/original/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
-    "trailer_url": "https://www.youtube.com/watch?v=-sV69CJwUwU",
-    "overview": "A young mechanic fakes an engagement with racing's most scandalous star \u2014 officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything \u2014 including what's already become so much more than just a deal.",
-    "release_date": "2026-10-27",
-    "director": "Sergej Moya",
+    "poster_url": "https://image.tmdb.org/t/p/w500/602vevIURmpDfzbnv5Ubi6wIkQm.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/original/hoyAALgfmjMEK7O1wZ4r8wT91RP.jpg",
+    "trailer_url": "https://www.youtube.com/watch?v=J_yqhM43g2Y",
+    "overview": "A skilled Hollywood stuntman moonlights as a getaway driver for criminals while maintaining an icy exterior. He gradually warms up to his neighbor Irene and her young son, Benicio. When Irene's husband is released from prison, he enlists the stuntman's help in a million-dollar heist that goes horribly wrong, putting their lives in danger.",
+    "release_date": "2011-09-15",
+    "director": "Nicolas Winding Refn",
     "cast": [
-      "Lisa-Marie Koroll",
-      "Amin Baahmed",
-      "Gustav Schmidt"
+      "Ryan Gosling",
+      "Carey Mulligan",
+      "Bryan Cranston"
     ]
   },
   {
@@ -2419,7 +2427,9 @@
     "availability": {
       "GB": {
         "providers": [
-          "MGM Plus Amazon Channel"
+          "HBO Max Amazon Channel",
+          "MGM Plus Amazon Channel",
+          "HBO Max"
         ],
         "prime": true,
         "free_any": true
@@ -2518,7 +2528,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.196,
+    "tmdb_rating": 7.197,
     "runtime": 118,
     "genres": [
       "Adventure",
@@ -2588,14 +2598,13 @@
       },
       "NZ": {
         "providers": [
-          "Netflix",
-          "Disney Plus"
+          "Netflix"
         ],
         "prime": false,
         "free_any": true
       }
     },
-    "tmdb_rating": 8.438,
+    "tmdb_rating": 8.4,
     "runtime": 139,
     "genres": [
       "Drama",
@@ -2805,7 +2814,7 @@
     "genres": [
       "Documentary"
     ],
-    "poster_url": "https://image.tmdb.org/t/p/w500/xhK6bl1zO2UTYXMMV0HEmSSbXWQ.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/2qMGni2LnLx9DsTUnRcuEgKhVVB.jpg",
     "backdrop_url": null,
     "trailer_url": "https://www.youtube.com/watch?v=g5LJzt1F3JE",
     "overview": "In 2007 Queens Park Rangers, a small Football Club of West London, were bottom of England's Second League and 2 hours from bankruptcy. Just as the club faced liquidation, they were bought by billionaire businessmen. Filmed in an observational fashion from a poetic distance, the documentary follows the larger than life and high profile characters who put their money and reputations on the line through 4 tumultuous years of enormous ups and downs. For 98 dramatic minutes we are given unprecedented access and remarkable insight into the worlds of sport, business, finance, power and ego - culminating in success in 2011, when QPR won promotion to the Premier League and the four year plan - set out by the owners in 2007 - was spectacularly achieved.",
@@ -2867,7 +2876,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.119,
+    "tmdb_rating": 8.118,
     "runtime": 117,
     "genres": [
       "Drama",
@@ -2913,7 +2922,8 @@
         "providers": [
           "Super Channel Plus",
           "Super Channel Amazon Channel",
-          "fuboTV"
+          "fuboTV",
+          "Tele Quebec"
         ],
         "prime": true,
         "free_any": true
@@ -2997,7 +3007,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.569,
+    "tmdb_rating": 7.567,
     "runtime": 107,
     "genres": [
       "Science Fiction",
@@ -3066,7 +3076,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.365,
+    "tmdb_rating": 7.368,
     "runtime": 117,
     "genres": [
       "Crime",
@@ -3319,7 +3329,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.847,
+    "tmdb_rating": 6.8,
     "runtime": 102,
     "genres": [
       "Crime",
@@ -3385,7 +3395,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.821,
+    "tmdb_rating": 6.83,
     "runtime": 100,
     "genres": [
       "Comedy",
@@ -3452,7 +3462,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.711,
+    "tmdb_rating": 7.71,
     "runtime": 100,
     "genres": [
       "Drama"
@@ -3489,10 +3499,10 @@
       "GB": {
         "providers": [
           "HBO Max Amazon Channel",
+          "BBC iPlayer",
           "STUDIOCANAL PRESENTS Apple TV Channel",
           "Studiocanal Presents Amazon Channel",
-          "HBO Max",
-          "BBC iPlayer"
+          "HBO Max"
         ],
         "prime": true,
         "free_any": true
@@ -3529,7 +3539,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.013,
+    "tmdb_rating": 7.008,
     "runtime": 106,
     "genres": [
       "Comedy"
@@ -3661,7 +3671,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 6.359,
+    "tmdb_rating": 6.358,
     "runtime": 115,
     "genres": [
       "Crime",
@@ -3751,7 +3761,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.495,
+    "tmdb_rating": 8.5,
     "runtime": 169,
     "genres": [
       "Adventure",
@@ -4039,7 +4049,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.896,
+    "tmdb_rating": 7.897,
     "runtime": 86,
     "genres": [
       "Documentary",
@@ -4068,7 +4078,6 @@
       "GB": {
         "providers": [
           "Amazon Prime Video",
-          "Disney Plus",
           "HBO Max Amazon Channel",
           "Now TV Cinema",
           "Amazon Prime Video with Ads",
@@ -4086,7 +4095,6 @@
       },
       "CA": {
         "providers": [
-          "Disney Plus",
           "Criterion Channel",
           "Crave Amazon Channel"
         ],
@@ -4096,7 +4104,6 @@
       "AU": {
         "providers": [
           "Amazon Prime Video",
-          "Disney Plus",
           "Stan",
           "Amazon Prime Video with Ads"
         ],
@@ -4105,8 +4112,7 @@
       },
       "NZ": {
         "providers": [
-          "Amazon Prime Video",
-          "Disney Plus"
+          "Amazon Prime Video"
         ],
         "prime": true,
         "free_any": true
@@ -4311,7 +4317,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.3,
+    "tmdb_rating": 8.288,
     "runtime": 111,
     "genres": [
       "Crime",
@@ -4425,7 +4431,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.072,
+    "tmdb_rating": 7.1,
     "runtime": 119,
     "genres": [
       "Adventure",
@@ -4491,7 +4497,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.758,
+    "tmdb_rating": 7.759,
     "runtime": 94,
     "genres": [
       "Comedy"
@@ -4560,7 +4566,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 5.901,
+    "tmdb_rating": 5.912,
     "runtime": 98,
     "genres": [
       "Thriller",
@@ -4607,7 +4613,6 @@
       "CA": {
         "providers": [
           "Amazon Prime Video",
-          "Disney Plus",
           "Crave",
           "Starz Amazon Channel",
           "Amazon Prime Video with Ads",
@@ -4645,7 +4650,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.453,
+    "tmdb_rating": 8.454,
     "runtime": 179,
     "genres": [
       "Adventure",
@@ -4653,7 +4658,7 @@
       "Action"
     ],
     "poster_url": "https://image.tmdb.org/t/p/w500/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/original/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/original/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=_nZdmwHrcnw",
     "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
     "release_date": "2001-12-18",
@@ -4674,9 +4679,11 @@
     "availability": {
       "GB": {
         "providers": [
+          "Netflix",
           "Amazon Prime Video",
           "HBO Max Amazon Channel",
           "Now TV Cinema",
+          "Netflix Standard with Ads",
           "Amazon Prime Video with Ads",
           "HBO Max"
         ],
@@ -4789,7 +4796,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.72,
+    "tmdb_rating": 7.722,
     "runtime": 189,
     "genres": [
       "Drama"
@@ -4862,7 +4869,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.374,
+    "tmdb_rating": 7.377,
     "runtime": 94,
     "genres": [
       "Documentary"
@@ -4924,7 +4931,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.551,
+    "tmdb_rating": 7.552,
     "runtime": 138,
     "genres": [
       "Drama"
@@ -5063,7 +5070,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.141,
+    "tmdb_rating": 7.143,
     "runtime": 147,
     "genres": [
       "Horror",
@@ -5116,7 +5123,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.242,
+    "tmdb_rating": 7.2,
     "runtime": 123,
     "genres": [
       "Drama",
@@ -5184,7 +5191,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.517,
+    "tmdb_rating": 7.515,
     "runtime": 128,
     "genres": [
       "Drama",
@@ -5267,7 +5274,6 @@
       "GB": {
         "providers": [
           "Amazon Prime Video",
-          "Disney Plus",
           "HBO Max Amazon Channel",
           "Amazon Prime Video with Ads",
           "HBO Max"
@@ -5288,7 +5294,6 @@
       "AU": {
         "providers": [
           "Amazon Prime Video",
-          "Disney Plus",
           "Stan",
           "Rialto Amazon Channel",
           "Amazon Prime Video with Ads"
@@ -5299,7 +5304,6 @@
       "NZ": {
         "providers": [
           "Amazon Prime Video",
-          "Disney Plus",
           "Rialto Amazon Channel"
         ],
         "prime": true,
@@ -5342,7 +5346,6 @@
       },
       "US": {
         "providers": [
-          "Disney Plus",
           "Hulu"
         ],
         "prime": false,
@@ -5372,7 +5375,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.435,
+    "tmdb_rating": 6.4,
     "runtime": 104,
     "genres": [
       "Comedy"
@@ -5399,10 +5402,12 @@
     "availability": {
       "GB": {
         "providers": [
+          "Amazon Prime Video",
           "Paramount Plus",
           "Sky Go",
           "Now TV Cinema",
           "Paramount+ Amazon Channel",
+          "Amazon Prime Video with Ads",
           "Paramount Plus Premium",
           "Paramount Plus Basic with Ads"
         ],
@@ -5518,7 +5523,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.159,
+    "tmdb_rating": 7.16,
     "runtime": 108,
     "genres": [
       "Drama"
@@ -5588,7 +5593,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.577,
+    "tmdb_rating": 7.578,
     "runtime": 102,
     "genres": [
       "Adventure",
@@ -5662,7 +5667,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.086,
+    "tmdb_rating": 8.087,
     "runtime": 145,
     "genres": [
       "Drama"
@@ -5725,7 +5730,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.832,
+    "tmdb_rating": 7.83,
     "runtime": 124,
     "genres": [
       "Drama"
@@ -5800,7 +5805,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.746,
+    "tmdb_rating": 7.744,
     "runtime": 120,
     "genres": [
       "Drama",
@@ -5871,7 +5876,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.5,
+    "tmdb_rating": 7.471,
     "runtime": 89,
     "genres": [
       "Action",
@@ -5938,6 +5943,7 @@
       },
       "AU": {
         "providers": [
+          "BINGE",
           "Paramount Plus",
           "Paramount+ Amazon Channel",
           "Foxtel Now",
@@ -6027,12 +6033,12 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.0,
+    "tmdb_rating": 8.007,
     "runtime": 102,
     "genres": [
       "Drama"
     ],
-    "poster_url": "https://image.tmdb.org/t/p/w500/9BTwsLaMVHOGFlmsSlx5QYCaXb.jpg",
+    "poster_url": "https://image.tmdb.org/t/p/w500/a1BrBoErndBAYEZZEJaotIJ6CE1.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/original/7tZt3PA948fvSTFx0699YF44Tdt.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=NEKjZSTo0Uk",
     "overview": "The drug-induced utopias of four Coney Island residents are shattered when their addictions run deep.",
@@ -6174,7 +6180,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.612,
+    "tmdb_rating": 7.613,
     "runtime": 135,
     "genres": [
       "Drama"
@@ -6257,11 +6263,11 @@
         "providers": [
           "Amazon Prime Video",
           "Paramount Plus",
+          "BBC iPlayer",
           "Paramount+ Amazon Channel",
           "Amazon Prime Video with Ads",
           "Paramount Plus Premium",
-          "Paramount Plus Basic with Ads",
-          "BBC iPlayer"
+          "Paramount Plus Basic with Ads"
         ],
         "prime": true,
         "free_any": true
@@ -6289,7 +6295,6 @@
       "AU": {
         "providers": [
           "BINGE",
-          "Foxtel Now",
           "Stan",
           "Binge Amazon Channel"
         ],
@@ -6348,9 +6353,11 @@
         "free_any": true
       },
       "CA": {
-        "providers": [],
+        "providers": [
+          "Crave"
+        ],
         "prime": false,
-        "free_any": false
+        "free_any": true
       },
       "AU": {
         "providers": [
@@ -6365,7 +6372,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.571,
+    "tmdb_rating": 8.57,
     "runtime": 195,
     "genres": [
       "Drama",
@@ -6424,7 +6431,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.007,
+    "tmdb_rating": 7.003,
     "runtime": 89,
     "genres": [
       "Crime",
@@ -6486,7 +6493,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.1,
+    "tmdb_rating": 7.103,
     "runtime": 127,
     "genres": [
       "Comedy",
@@ -6545,7 +6552,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.916,
+    "tmdb_rating": 6.914,
     "runtime": 97,
     "genres": [
       "Science Fiction",
@@ -6553,7 +6560,7 @@
       "Mystery"
     ],
     "poster_url": "https://image.tmdb.org/t/p/w500/5nbkShkOEXUoKVhaX0XG41wyBkq.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/original/m8NHyJklrrg4DxvgSQRLdZQQZNZ.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/original/100DtVKrW33WrLzHm7u7s8LKVtb.jpg",
     "trailer_url": "https://www.youtube.com/watch?v=qTsqrniHuhw",
     "overview": "In the year 2022, overcrowding, pollution,  and resource depletion have reduced society\u2019s leaders to finding food for the teeming masses. The answer is Soylent Green.",
     "release_date": "1973-04-18",
@@ -6654,7 +6661,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.803,
+    "tmdb_rating": 7.805,
     "runtime": 103,
     "genres": [
       "Drama"
@@ -6715,7 +6722,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.207,
+    "tmdb_rating": 8.2,
     "runtime": 121,
     "genres": [
       "Adventure",
@@ -6768,7 +6775,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.371,
+    "tmdb_rating": 8.39,
     "runtime": 77,
     "genres": [
       "Drama"
@@ -6794,11 +6801,9 @@
     "not_found_on_tmdb": false,
     "availability": {
       "GB": {
-        "providers": [
-          "Disney Plus"
-        ],
+        "providers": [],
         "prime": false,
-        "free_any": true
+        "free_any": false
       },
       "US": {
         "providers": [],
@@ -6821,7 +6826,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.9,
+    "tmdb_rating": 7.94,
     "runtime": 107,
     "genres": [
       "Documentary"
@@ -6882,7 +6887,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.428,
+    "tmdb_rating": 7.427,
     "runtime": 100,
     "genres": [
       "Drama",
@@ -6978,7 +6983,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.536,
+    "tmdb_rating": 6.537,
     "runtime": 94,
     "genres": [
       "Drama",
@@ -7014,7 +7019,6 @@
       },
       "US": {
         "providers": [
-          "Disney Plus",
           "Hulu",
           "fuboTV",
           "YouTube TV",
@@ -7046,7 +7050,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.469,
+    "tmdb_rating": 7.5,
     "runtime": 114,
     "genres": [
       "Drama",
@@ -7084,8 +7088,8 @@
       },
       "US": {
         "providers": [
-          "fuboTV",
           "Peacock Premium",
+          "TCM",
           "Peacock Premium Plus",
           "BFI Player Amazon Channel",
           "Shout! Factory Amazon Channel",
@@ -7095,11 +7099,9 @@
         "free_any": true
       },
       "CA": {
-        "providers": [
-          "fuboTV"
-        ],
+        "providers": [],
         "prime": false,
-        "free_any": true
+        "free_any": false
       },
       "AU": {
         "providers": [],
@@ -7112,7 +7114,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.261,
+    "tmdb_rating": 7.268,
     "runtime": 118,
     "genres": [
       "Comedy",
@@ -7180,7 +7182,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.378,
+    "tmdb_rating": 7.377,
     "runtime": 116,
     "genres": [
       "Drama"
@@ -7247,7 +7249,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.3,
+    "tmdb_rating": 7.292,
     "runtime": 109,
     "genres": [
       "Action",
@@ -7417,7 +7419,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.667,
+    "tmdb_rating": 7.665,
     "runtime": 135,
     "genres": [
       "Drama",
@@ -7463,7 +7465,6 @@
       },
       "CA": {
         "providers": [
-          "Disney Plus",
           "Criterion Channel",
           "Crave Amazon Channel"
         ],
@@ -7473,7 +7474,6 @@
       "AU": {
         "providers": [
           "Amazon Prime Video",
-          "Disney Plus",
           "Amazon Prime Video with Ads"
         ],
         "prime": true,
@@ -7481,14 +7481,13 @@
       },
       "NZ": {
         "providers": [
-          "Amazon Prime Video",
-          "Disney Plus"
+          "Amazon Prime Video"
         ],
         "prime": true,
         "free_any": true
       }
     },
-    "tmdb_rating": 7.763,
+    "tmdb_rating": 7.764,
     "runtime": 109,
     "genres": [
       "Drama",
@@ -7551,7 +7550,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.093,
+    "tmdb_rating": 7.092,
     "runtime": 137,
     "genres": [
       "Drama"
@@ -7605,7 +7604,6 @@
           "Starz Amazon Channel",
           "Screambox Amazon Channel",
           "FlixFling",
-          "TCM",
           "HBO Max",
           "Starz",
           "Shudder Apple TV channel",
@@ -7618,6 +7616,7 @@
           "Kanopy",
           "Hoopla",
           "FlixHouse",
+          "Screambox",
           "Darkroom",
           "Public Domain Movies",
           "Fawesome",
@@ -7628,37 +7627,33 @@
       },
       "CA": {
         "providers": [
-          "Amazon Prime Video",
           "JustWatch TV Plus",
           "Criterion Channel",
           "Hollywood Suite",
           "FlixFling",
           "Hollywood Suite Amazon Channel",
-          "Amazon Prime Video with Ads",
           "Bloodstream",
           "Brew",
           "Sony Pictures Core Amazon Channel",
-          "JustWatch TV Free"
+          "JustWatch TV Free",
+          "Screambox"
         ],
         "prime": true,
         "free_any": true
       },
       "AU": {
         "providers": [
-          "Amazon Prime Video",
           "JustWatch TV Plus",
-          "Amazon Prime Video with Ads",
           "Bloodstream",
           "Brew",
           "JustWatch TV Free",
           "Beamafilm"
         ],
-        "prime": true,
+        "prime": false,
         "free_any": true
       },
       "NZ": {
         "providers": [
-          "Amazon Prime Video",
           "JustWatch TV Plus",
           "Rialto Amazon Channel",
           "Bloodstream",
@@ -7725,7 +7720,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.362,
+    "tmdb_rating": 7.359,
     "runtime": 120,
     "genres": [
       "Drama",
@@ -7859,7 +7854,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.158,
+    "tmdb_rating": 7.159,
     "runtime": 137,
     "genres": [
       "Action",
@@ -7922,7 +7917,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.451,
+    "tmdb_rating": 7.448,
     "runtime": 110,
     "genres": [
       "Comedy",
@@ -7984,7 +7979,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 8.105,
+    "tmdb_rating": 8.113,
     "runtime": 110,
     "genres": [
       "Documentary"
@@ -8117,6 +8112,7 @@
         "providers": [
           "Amazon Prime Video",
           "Apple TV",
+          "BINGE",
           "Paramount+ Amazon Channel",
           "Foxtel Now",
           "Stan",
@@ -8138,7 +8134,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.382,
+    "tmdb_rating": 7.383,
     "runtime": 121,
     "genres": [
       "Drama"
@@ -8200,7 +8196,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.446,
+    "tmdb_rating": 7.447,
     "runtime": 171,
     "genres": [
       "Drama",
@@ -8323,7 +8319,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.344,
+    "tmdb_rating": 6.343,
     "runtime": 116,
     "genres": [
       "Thriller",
@@ -8390,7 +8386,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.344,
+    "tmdb_rating": 6.343,
     "runtime": 116,
     "genres": [
       "Thriller",
@@ -8509,7 +8505,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.538,
+    "tmdb_rating": 7.537,
     "runtime": 109,
     "genres": [
       "Drama",
@@ -8647,7 +8643,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 8.06,
+    "tmdb_rating": 8.062,
     "runtime": 158,
     "genres": [
       "Drama"
@@ -8710,7 +8706,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.491,
+    "tmdb_rating": 7.494,
     "runtime": 102,
     "genres": [
       "Drama",
@@ -9018,7 +9014,7 @@
         "free_any": false
       }
     },
-    "tmdb_rating": 7.133,
+    "tmdb_rating": 7.134,
     "runtime": 111,
     "genres": [
       "Drama",
@@ -9126,11 +9122,9 @@
         "free_any": false
       },
       "US": {
-        "providers": [
-          "Disney Plus"
-        ],
+        "providers": [],
         "prime": false,
-        "free_any": true
+        "free_any": false
       },
       "CA": {
         "providers": [
@@ -9154,7 +9148,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.462,
+    "tmdb_rating": 7.468,
     "runtime": 101,
     "genres": [
       "Animation",
@@ -9226,7 +9220,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 6.61,
+    "tmdb_rating": 6.609,
     "runtime": 114,
     "genres": [
       "Comedy",
@@ -9419,7 +9413,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.482,
+    "tmdb_rating": 7.483,
     "runtime": 112,
     "genres": [
       "Science Fiction"
@@ -9488,7 +9482,7 @@
         "free_any": true
       }
     },
-    "tmdb_rating": 7.482,
+    "tmdb_rating": 7.483,
     "runtime": 112,
     "genres": [
       "Science Fiction"
