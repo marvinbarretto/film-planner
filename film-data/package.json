@@ -1,0 +1,18 @@
+{
+  "name": "film-data",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node src/build.ts",
+    "path": "node src/path.ts",
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2"
+  }
+}
