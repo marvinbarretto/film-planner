@@ -96,7 +96,11 @@ Merged with personal watchlist in UI
    - Scripts to scrape/curate film collection data
    - Outputs raw JSON with collection metadata (spine numbers, etc.)
 
-6. **.github/workflows/weekly.yml** - GitHub Actions automation
+6. **film-data/** - The rebuild's data layer (see `film-data/README.md`)
+   - Builds a SQLite graph of titles, people and credits from TMDb, in TypeScript
+   - Will replace the Python scripts and `films.json`; the website does not use it yet
+
+7. **.github/workflows/weekly.yml** - GitHub Actions automation
    - Runs every Sunday at 9 AM UTC
    - Can be manually triggered anytime
    - Uses secrets: TMDB_API_KEY

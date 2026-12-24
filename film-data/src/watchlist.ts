@@ -10,7 +10,7 @@ export interface WatchlistEntry extends Wanted {
 }
 export interface Watchlist {
   titles: WatchlistEntry[]
-  /** Rows only Marvin can settle. They stay out of the graph until he does. */
+  /** Rows whose title is still in doubt. They stay out of the graph until someone settles them. */
   pending: { sheetTitle: string; candidates: Wanted[] }[]
 }
 
