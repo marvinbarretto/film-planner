@@ -209,6 +209,15 @@
       ]
     },
     {
+      "id": null,
+      "kind": "movie",
+      "title": "Britain's Strictest Headmistress",
+      "year": 2022,
+      "sheetTitles": [
+        "Michaela school"
+      ]
+    },
+    {
       "id": "movie/142",
       "kind": "movie",
       "title": "Brokeback Mountain",
@@ -470,6 +479,15 @@
       ]
     },
     {
+      "id": null,
+      "kind": "movie",
+      "title": "Hatton",
+      "year": 2023,
+      "sheetTitles": [
+        "Hatton Documentary"
+      ]
+    },
+    {
       "id": "movie/32054",
       "kind": "movie",
       "title": "Hope And Glory",
@@ -530,6 +548,15 @@
       "year": 2009,
       "sheetTitles": [
         "in The Loop"
+      ]
+    },
+    {
+      "id": null,
+      "kind": "movie",
+      "title": "Infernal Affairs",
+      "year": 2002,
+      "sheetTitles": [
+        "Internal Affairs"
       ]
     },
     {
@@ -929,6 +956,15 @@
       ]
     },
     {
+      "id": null,
+      "kind": "movie",
+      "title": "Squaring the Circle (The Story of Hipgnosis)",
+      "year": 2022,
+      "sheetTitles": [
+        "squaring the circle"
+      ]
+    },
+    {
       "id": "movie/11",
       "kind": "movie",
       "title": "Star Wars",
@@ -1294,47 +1330,12 @@
   ],
   "pending": [
     {
-      "sheetTitle": "Hatton Documentary",
-      "candidates": [
-        {
-          "kind": "movie",
-          "title": "Hatton",
-          "year": 2023
-        }
-      ]
-    },
-    {
-      "sheetTitle": "Internal Affairs",
-      "candidates": [
-        {
-          "kind": "movie",
-          "title": "Infernal Affairs",
-          "year": 2002
-        },
-        {
-          "kind": "movie",
-          "title": "Internal Affairs",
-          "year": 1990
-        }
-      ]
-    },
-    {
       "sheetTitle": "Levellers",
       "candidates": [
         {
           "kind": "movie",
           "title": "A Curious Life",
           "year": 2015
-        }
-      ]
-    },
-    {
-      "sheetTitle": "Michaela school",
-      "candidates": [
-        {
-          "kind": "movie",
-          "title": "Britain's Strictest Headmistress",
-          "year": 2022
         }
       ]
     },
@@ -1350,20 +1351,6 @@
           "kind": "movie",
           "title": "Next Goal Wins",
           "year": 2023
-        }
-      ]
-    },
-    {
-      "sheetTitle": "Politics Speak",
-      "candidates": []
-    },
-    {
-      "sheetTitle": "squaring the circle",
-      "candidates": [
-        {
-          "kind": "movie",
-          "title": "Squaring the Circle (The Story of Hipgnosis)",
-          "year": 2022
         }
       ]
     }
