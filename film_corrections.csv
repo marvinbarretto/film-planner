@@ -1,0 +1,37 @@
+sheet_title,matched_now,type,correct_title,correct_year,confidence,why
+24 (tanzanian Boys,,tv,24,2001,high,TV series; the checker only searches films
+Alice in Borderland,,tv,Alice in Borderland,2020,high,TV series; the checker only searches films
+Alice in borderland,,tv,Alice in Borderland,2020,high,TV series; the checker only searches films
+Altered Carbon,"2020, 75 min, Yoshiyuki Okada",tv,Altered Carbon,2018,high,TV series; the checker only searches films
+Archer,"2017, 86 min, Valerie Weiss",tv,Archer,2009,high,TV series; the checker only searches films
+Catastrophe...,"2001, 6 min, David Mamet",tv,Catastrophe,2015,high,TV series; the checker only searches films
+Dopesic,"2016, 52 min, Shawney Cohen",tv,Dopesick,2021,high,TV series; the checker only searches films
+Dopesic,"2016, 52 min, Shawney Cohen",tv,Dopesick,2021,high,TV series; the checker only searches films
+Firefly,"2023, 105 min, Zig Madamba Dulay",tv,Firefly,2002,high,TV series; the checker only searches films
+Line of Duty,"2019, 98 min, Steven C. Miller",tv,Line of Duty,2012,high,TV series; the checker only searches films
+mr Robot,"2025, 90 min, Lee Dae-hee",tv,Mr. Robot,2015,high,TV series; the checker only searches films
+Prison Break,"2009, 89 min, Kevin Hooks",tv,Prison Break,2005,high,TV series; the checker only searches films
+Spooks,"1953, 16 min, Jules White",tv,Spooks,2002,high,TV series; the checker only searches films
+Stranger Things,"2013, 77 min, Ron Eyal",tv,Stranger Things,2016,high,TV series; the checker only searches films
+The Good Place,"2019, 43 min, no director",tv,The Good Place,2016,high,TV series; the checker only searches films
+the Night Of',"1968, 96 min, George A. Romero",tv,The Night Of,2016,high,TV series; the checker only searches films
+the Wire,"2021, 116 min, Mikael Håfström",tv,The Wire,2002,high,TV series; the checker only searches films
+The Wire,"2021, 116 min, Mikael Håfström",tv,The Wire,2002,high,TV series; the checker only searches films
+Porko Rosso Film,,film,Porco Rosso,1992,high,Misspelt
+apocolypto,,film,Apocalypto,2006,high,Misspelt
+la Vie D'adèle Film,,film,Blue Is the Warmest Colour,2013,high,English title of La Vie d'Adèle
+Get Carter Article About Cult British Films,,film,Get Carter,1971,high,Extra words in the title
+This is England Shane Meadows,,film,This Is England,2006,high,"Its link is to the film; duplicate of the row ""This is England."""
+Watch The Figo Affair: The Transfer That Changed Football,,film,The Figo Affair: The Transfer that Changed Football,2022,high,"Extra word ""Watch"""
+Kaiser,"2007, 70 min, Masaki Harada",film,Kaiser! The Greatest Footballer Never to Play Football,2018,high,Its note describes this documentary
+Irony of Fate,"1910, 15 min, Harry Solter",film,"The Irony of Fate, or Enjoy Your Bath!",1976,high,Its note says Russian romcom; matched a 1910 short
+Arjun Sen Jaw Surgery,,film,I Want to Talk,2024,high,Abhishek Bachchan plays Arjun Sen
+Internal Affairs,"1990, 115 min, Mike Figgis",film,Infernal Affairs,2002,medium,"Its note seems to say Hong Kong, not the 1990 US film"
+Hatton Documentary,,film,Hatton,2023,medium,Ricky Hatton documentary; its note says Sky
+Michaela school,,film,Britain's Strictest Headmistress,2022,medium,"Its Vimeo link is named ""strictest""; may not be on TMDb"
+Politics Speak,,not_a_film,Read My Lips: Why Politicians Speak the Way They Do,2015,low,"Links to a BBC programme page, probably this radio documentary"
+Iccl Human Rights Film Awards,,not_a_film,,,high,"An awards event, not a film"
+test,"2026, 113 min, Sam McConnell",remove,,,high,Test row
+squaring the circle,"1984, 115 min, Mike Hodges",film,Squaring the Circle (The Story of Hipgnosis),2022,low,Matched a 1984 TV play; its link is to something else
+Levellers,"2025, 95 min, Andrew Hasson",film,A Curious Life,2015,low,Levellers documentary; matched a 2025 concert film
+Next Goal Wins,"2023, 104 min, Taika Waititi",film,Next Goal Wins,2014,low,Could be the 2014 documentary instead of the 2023 film
