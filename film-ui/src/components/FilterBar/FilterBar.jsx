@@ -105,7 +105,7 @@ function FilterBar({
       <div className={styles.searchContainer}>
         <input
           type="text"
-          placeholder="Search films..."
+          placeholder="Search title, actor, director, genre..."
           value={filters.search}
           onChange={handleSearchChange}
           className={styles.searchInput}
@@ -144,7 +144,7 @@ function FilterBar({
           className={`${styles.toggle} ${filters.showFreeOnly ? styles.active : ''}`}
           onClick={handleFreeToggle}
         >
-          Free Only
+          Streaming Now
         </button>
 
         <button

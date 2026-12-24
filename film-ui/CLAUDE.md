@@ -94,8 +94,8 @@ All state lives in `App.jsx` - no external state library:
 - Implements sort and "Surprise Me" functionality
 
 **FilterBar (src/components/FilterBar/FilterBar.jsx)**
-- Search input (searches title, genres, suggested_by)
-- Free toggle (Prime toggle removed - now uses Provider chips)
+- Search input (searches title, director, cast, genres, suggested_by)
+- "Streaming Now" toggle: `free_any`, which is true for paid subscriptions too (Prime toggle removed - now uses Provider chips)
 - **Collections section** - Toggle buttons for curated collections (Personal is always active)
 - Runtime filter chips (Under 90min, 90-120min, 2+ hours)
 - Multi-select genre chips
@@ -112,7 +112,7 @@ All state lives in `App.jsx` - no external state library:
 
 **FilmCard (src/components/FilmCard/FilmCard.jsx)**
 - Displays poster, title, year, rating
-- Shows provider badges (Prime, Free, etc.) based on selected country
+- Shows provider badges (Prime, Streaming, etc.) based on selected country
 - **Collection badge** - Shows collection name and spine number for collection films
 - Shows suggested_by or collection source
 - Hover effects with scale transform

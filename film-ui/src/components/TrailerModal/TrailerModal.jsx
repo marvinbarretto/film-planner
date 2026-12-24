@@ -1,8 +1,9 @@
 import { useEffect } from 'react'
 import PropTypes from 'prop-types'
+import { filmAvailability } from '@/utils/films'
 import styles from './TrailerModal.module.scss'
 
-function TrailerModal({ film, onClose }) {
+function TrailerModal({ film, selectedCountry, onClose }) {
   const {
     title,
     year,
@@ -13,14 +14,12 @@ function TrailerModal({ film, onClose }) {
     genres,
     overview,
     trailer_url,
-    prime,
-    free_any,
-    providers,
     suggested_by,
     notes,
     director,
     cast
   } = film
+  const { providers, prime } = filmAvailability(film, selectedCountry)
 
   // Close on ESC key
   useEffect(() => {
@@ -72,7 +71,7 @@ function TrailerModal({ film, onClose }) {
             <div className={styles.heroContent}>
               <h2 className={styles.title}>{title}</h2>
               <div className={styles.meta}>
-                <span className={styles.year}>{year}</span>
+                {year && <span className={styles.year}>{year}</span>}
                 {tmdb_rating && (
                   <>
                     <span className={styles.separator}>•</span>
@@ -94,6 +93,32 @@ function TrailerModal({ film, onClose }) {
 
         <div className={styles.content}>
           <div className={styles.main}>
+            {/* Where to Watch */}
+            <div className={styles.section}>
+              <h3>Where to Watch</h3>
+              {providers.length > 0 ? (
+                <>
+                  <div className={styles.providers}>
+                    {providers.map(provider => (
+                      <div key={provider} className={styles.provider}>
+                        {provider}
+                        {prime && provider.includes('Prime') && (
+                          <span className={styles.badge}>✓</span>
+                        )}
+                      </div>
+                    ))}
+                  </div>
+                  <p>Availability data from JustWatch</p>
+                </>
+              ) : (
+                <p>
+                  {film.tmdb_id
+                    ? `Not on a streaming service in ${selectedCountry} right now`
+                    : 'Unknown: this title has no match on TMDb'}
+                </p>
+              )}
+            </div>
+
             {/* Trailer */}
             {embedUrl && (
               <div className={styles.trailerContainer}>
@@ -144,23 +169,6 @@ function TrailerModal({ film, onClose }) {
               </div>
             )}
 
-            {/* Where to Watch */}
-            {providers && providers.length > 0 && (
-              <div className={styles.section}>
-                <h3>Where to Watch</h3>
-                <div className={styles.providers}>
-                  {providers.map(provider => (
-                    <div key={provider} className={styles.provider}>
-                      {provider}
-                      {prime && provider.includes('Prime') && (
-                        <span className={styles.badge}>✓</span>
-                      )}
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
             {/* Personal notes */}
             {(suggested_by || notes) && (
               <div className={styles.section}>
@@ -187,6 +195,7 @@ function TrailerModal({ film, onClose }) {
 TrailerModal.propTypes = {
   film: PropTypes.shape({
     title: PropTypes.string.isRequired,
+    tmdb_id: PropTypes.number,
     year: PropTypes.string,
     poster_url: PropTypes.string,
     backdrop_url: PropTypes.string,
@@ -195,14 +204,13 @@ TrailerModal.propTypes = {
     genres: PropTypes.arrayOf(PropTypes.string),
     overview: PropTypes.string,
     trailer_url: PropTypes.string,
-    prime: PropTypes.bool,
-    free_any: PropTypes.bool,
-    providers: PropTypes.arrayOf(PropTypes.string),
+    availability: PropTypes.object,
     suggested_by: PropTypes.string,
     notes: PropTypes.string,
     director: PropTypes.string,
     cast: PropTypes.arrayOf(PropTypes.string)
   }).isRequired,
+  selectedCountry: PropTypes.string.isRequired,
   onClose: PropTypes.func.isRequired
 }
 

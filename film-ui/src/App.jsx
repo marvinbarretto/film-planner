@@ -5,6 +5,7 @@ import FilmGrid from '@components/FilmGrid/FilmGrid'
 import FilterBar from '@components/FilterBar/FilterBar'
 import TrailerModal from '@components/TrailerModal/TrailerModal'
 import CountrySelector from '@components/CountrySelector/CountrySelector'
+import { filmKey, filmYear, matchesSearch } from '@/utils/films'
 import ExperimentsIndex from './experiments/ExperimentsIndex'
 import ExperimentLayout from './experiments/shared/ExperimentLayout'
 import FabBottomSheet from './experiments/FabBottomSheet/FabBottomSheet'
@@ -132,7 +133,7 @@ function App() {
   }
 
   // Merge films from personal list and selected collections
-  // Deduplicate by tmdb_id, merging collection metadata for films in multiple collections
+  // Deduplicate by filmKey, merging collection metadata for films in multiple collections
   const allFilms = useMemo(() => {
     const personal = films.map(f => ({ ...f, collection: 'personal', collection_meta: null }))
     const collections = selectedCollections
@@ -143,11 +144,12 @@ function App() {
     const filmMap = new Map()
 
     combined.forEach(film => {
-      const key = film.tmdb_id
+      const key = filmKey(film)
       if (!filmMap.has(key)) {
         // First occurrence - store film with collection as array
         filmMap.set(key, {
           ...film,
+          year: filmYear(film),
           collections: [film.collection],
           collection_metas: film.collection_meta ? [{ collection: film.collection, ...film.collection_meta }] : []
         })
@@ -219,24 +221,17 @@ function App() {
 
     const result = allFilms.filter(film => {
       // Search filter
-      if (filters.search) {
-        const searchLower = filters.search.toLowerCase()
-        const matchesTitle = film.title.toLowerCase().includes(searchLower)
-        const matchesGenres = film.genres?.some(g => g.toLowerCase().includes(searchLower))
-        const matchesSuggestedBy = film.suggested_by?.toLowerCase().includes(searchLower)
-
-        if (!matchesTitle && !matchesGenres && !matchesSuggestedBy) {
-          console.log(`❌ SEARCH: "${film.title}" doesn't match search "${filters.search}"`)
-          return false
-        }
+      if (!matchesSearch(film, filters.search)) {
+        console.log(`❌ SEARCH: "${film.title}" doesn't match search "${filters.search}"`)
+        return false
       }
 
       // Get country-specific availability data
       const countryData = film.availability?.[selectedCountry] || { providers: [], prime: false, free_any: false }
 
-      // Free filter
+      // Streaming filter. free_any is true for paid subscriptions too, so it means "streaming", not "free"
       if (filters.showFreeOnly && !countryData.free_any) {
-        console.log(`❌ FREE: "${film.title}" is not free in ${selectedCountry}`)
+        console.log(`❌ STREAMING: "${film.title}" is not streaming in ${selectedCountry}`)
         return false
       }
 
@@ -357,8 +352,8 @@ function App() {
     }).length
   }, [allFilms, selectedCountry])
 
-  // Count free films for selected country
-  const freeCount = useMemo(() => {
+  // Count films on any streaming service (paid or free) for selected country
+  const streamingCount = useMemo(() => {
     return allFilms.filter(film => {
       const countryData = film.availability?.[selectedCountry]
       return countryData?.free_any
@@ -467,7 +462,7 @@ function App() {
             </div>
           </div>
           <p>
-            {filteredFilms.length} of {allFilms.length} films • {realPrimeCount} on Prime • {freeCount} free ({selectedCountry})
+            {filteredFilms.length} of {allFilms.length} films • {realPrimeCount} on Prime • {streamingCount} streaming ({selectedCountry})
             {selectedCollections.length > 1 && (
               <span> • {selectedCollections.filter(c => c !== 'personal').join(' + ')}</span>
             )}
@@ -494,7 +489,7 @@ function App() {
       </div>
 
       {selectedFilm && (
-        <TrailerModal film={selectedFilm} onClose={() => setSelectedFilm(null)} />
+        <TrailerModal film={selectedFilm} selectedCountry={selectedCountry} onClose={() => setSelectedFilm(null)} />
       )}
     </div>
   )

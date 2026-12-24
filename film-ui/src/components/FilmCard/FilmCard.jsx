@@ -57,7 +57,7 @@ function FilmCard({ film, selectedCountry, onClick }) {
           )}
           {!not_found_on_tmdb && free_any && !isRealPrime && (
             <span className={`${styles.badge} ${styles.free}`}>
-              Free
+              Streaming
             </span>
           )}
         </div>
@@ -67,7 +67,7 @@ function FilmCard({ film, selectedCountry, onClick }) {
       <div className={styles.info}>
         <div className={styles.mainInfo}>
           <h3 className={styles.title}>
-            {title} <span className={styles.year}>({year})</span>
+            {title} {year && <span className={styles.year}>({year})</span>}
           </h3>
 
           <div className={styles.meta}>

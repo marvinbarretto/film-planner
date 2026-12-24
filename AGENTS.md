@@ -62,8 +62,8 @@ Merged with personal watchlist in UI
    - **Tech Stack:** React 19 + Vite + Sass + PropTypes
    - **Features:**
      - Film grid with TMDb poster images
-     - Search by title, genre, suggested_by, or collection
-     - Filters: Prime toggle, Free toggle, Genre chips, Provider chips, Suggested By chips, Runtime chips
+     - Search by title, director, cast, genre, or suggested_by
+     - Filters: "Streaming Now" toggle, Genre chips, Provider chips, Suggested By chips, Runtime chips
      - **Collections toggle** - Merge curated collections (Criterion) with personal watchlist
      - Sort options: Rating, Year, Runtime, Title, Recently Added
      - "Surprise Me" random film picker
