@@ -1,0 +1,56 @@
+.credits {
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.credits > h2,
+.hint {
+  text-align: center;
+}
+
+.hint {
+  margin: 0.5rem auto 2rem;
+  max-width: 46ch;
+  color: var(--dim);
+  font-size: 0.9375rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  padding: 0.3125rem 0;
+}
+
+.row dt {
+  padding-top: 0.25rem;
+  color: var(--dim);
+  line-height: 1.3;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.name {
+  display: block;
+  font: 700 1.625rem/1.25 var(--font-display);
+}
+
+.others {
+  color: var(--dim);
+  font: 400 0.875rem/1 var(--font-text);
+}
+
+.credits summary {
+  width: fit-content;
+  padding: 0.5rem 0;
+  color: var(--dim);
+  cursor: pointer;
+}
+
+.credits summary:hover {
+  color: var(--ink);
+}
+
+.more > summary {
+  margin: 1.5rem auto 0;
+}

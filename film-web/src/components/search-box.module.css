@@ -1,0 +1,19 @@
+.form {
+  flex: 1 1 16rem;
+  max-width: 32rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--raised);
+  color: var(--ink);
+  font: inherit;
+}
+
+.input::placeholder {
+  color: var(--dim);
+  opacity: 1;
+}

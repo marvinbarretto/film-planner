@@ -68,6 +68,8 @@ CREATE TABLE availability (
   PRIMARY KEY (title_id, service, kind)
 ) WITHOUT ROWID;
 
+-- title_search and person_search are added at the end of a build, by src/search.ts.
+
 CREATE TABLE watchlist (
   title_id TEXT PRIMARY KEY REFERENCES titles (id)
 ) WITHOUT ROWID;

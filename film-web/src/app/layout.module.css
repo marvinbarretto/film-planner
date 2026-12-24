@@ -1,0 +1,25 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem 2rem;
+  flex-wrap: wrap;
+  padding: 1rem var(--gutter);
+}
+
+.home {
+  font: 800 1.75rem/1 var(--font-display);
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.main {
+  min-height: 100svh;
+  padding: 1.5rem var(--gutter) 5rem;
+}
+
+.footer {
+  padding: 1.5rem var(--gutter);
+  border-top: 1px solid var(--line);
+  color: var(--dim);
+  font-size: 0.875rem;
+}

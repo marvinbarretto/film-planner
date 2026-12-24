@@ -98,9 +98,13 @@ Merged with personal watchlist in UI
 
 6. **film-data/** - The rebuild's data layer (see `film-data/README.md`)
    - Builds a SQLite graph of titles, people and credits from TMDb, in TypeScript
-   - Will replace the Python scripts and `films.json`; the website does not use it yet
+   - Will replace the Python scripts and `films.json`; the live website does not use it yet
 
-7. **.github/workflows/weekly.yml** - GitHub Actions automation
+7. **film-web/** - The rebuild's website, in Next.js (see `film-web/README.md`)
+   - Search a title, open it, tap a person, tap another of their titles
+   - Reads `film-data/out/films.db`. Runs locally only; `film-ui/` is still the live site
+
+8. **.github/workflows/weekly.yml** - GitHub Actions automation
    - Runs every Sunday at 9 AM UTC
    - Can be manually triggered anytime
    - Uses secrets: TMDB_API_KEY

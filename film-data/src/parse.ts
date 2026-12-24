@@ -62,7 +62,7 @@ export interface RawTitle {
   original_title?: string; original_name?: string
   original_language?: string
   release_date?: string; first_air_date?: string
-  runtime?: number | null; episode_run_time?: number[]; last_episode_to_air?: { runtime?: number | null } | null
+  runtime?: number | null; episode_run_time?: number[]
   overview?: string
   vote_average?: number; vote_count?: number
   poster_path?: string | null; backdrop_path?: string | null
@@ -93,8 +93,9 @@ export function parseTitle(kind: Kind, raw: RawTitle): Title {
     language: raw.original_language ?? null,
     year: releaseDate ? Number(releaseDate.slice(0, 4)) : null,
     releaseDate,
-    // TMDb writes an unknown runtime as 0
-    runtime: raw.runtime || raw.episode_run_time?.[0] || raw.last_episode_to_air?.runtime || null,
+    // TMDb writes an unknown runtime as 0. For many series it knows only the last episode's, and finales
+    // run long (94 minutes for The Wire), so those stay unknown.
+    runtime: raw.runtime || raw.episode_run_time?.[0] || null,
     overview: raw.overview || null,
     rating: raw.vote_count ? raw.vote_average ?? null : null,
     votes: raw.vote_count ?? 0,
@@ -140,12 +141,16 @@ function parseCredits(kind: Kind, raw: RawTitle): Credit[] {
   return [...credits.values()]
 }
 
+// JustWatch often files iPlayer under subscriptions.
+const ALWAYS_FREE = new Set(['BBC iPlayer'])
+
 function parseOffers(raw: RawTitle, country: string): Title['offers'] {
   const offers = raw['watch/providers']?.results?.[country] ?? {}
   const found = new Map<string, Title['offers'][number]>()
   for (const [key, kind] of Object.entries(OFFER_KINDS)) {
-    for (const offer of (offers[key] ?? []) as { provider_name: string }[]) {
-      found.set(`${offer.provider_name}:${kind}`, { service: offer.provider_name, kind })
+    for (const { provider_name: service } of (offers[key] ?? []) as { provider_name: string }[]) {
+      const offer = { service, kind: ALWAYS_FREE.has(service) ? 'free' as const : kind }
+      found.set(`${service}:${offer.kind}`, offer)
     }
   }
   return [...found.values()]

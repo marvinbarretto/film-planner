@@ -7,6 +7,7 @@
   },
   "scripts": {
     "build": "node src/build.ts",
+    "index": "node src/index-search.ts",
     "path": "node src/path.ts",
     "test": "node --test",
     "typecheck": "tsc"

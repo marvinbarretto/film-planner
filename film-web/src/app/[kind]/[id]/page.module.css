@@ -1,0 +1,74 @@
+.title {
+  display: grid;
+  grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+  gap: 3.5rem clamp(1.5rem, 5vw, 4.5rem);
+}
+
+.title > section {
+  grid-column: 1 / -1;
+}
+
+.about {
+  max-width: 44rem;
+}
+
+.original {
+  margin-top: 0.75rem;
+  color: var(--dim);
+  font-style: italic;
+}
+
+.facts {
+  margin-top: 1rem;
+  color: var(--dim);
+}
+
+.onList {
+  margin-top: 0.25rem;
+  color: var(--mark);
+}
+
+.overview {
+  max-width: 62ch;
+  margin: 1.5rem 0 1rem;
+}
+
+.watch {
+  margin-top: 2.5rem;
+}
+
+.watch dl {
+  margin: 0.75rem 0;
+}
+
+.watch dl > div {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.watch dt,
+.checked {
+  color: var(--dim);
+}
+
+.checked {
+  font-size: 0.9375rem;
+}
+
+@media (max-width: 48rem) {
+  .title {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .poster {
+    width: 40vw;
+  }
+
+  .watch dl > div {
+    grid-template-columns: 6.5rem 1fr;
+  }
+}

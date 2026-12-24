@@ -37,10 +37,10 @@ test('an actor playing two parts is one credit with both characters', () => {
   assert.equal(title.credits[0]?.character, 'Mandrake / Dr. Strangelove')
 })
 
-test('reads a series: aggregate credits, creator, tv keywords, last episode runtime', () => {
+test('reads a series: aggregate credits, creator, tv keywords, and no runtime from the finale', () => {
   const title = parseTitle('tv', {
     id: 1438, name: 'The Wire', first_air_date: '2002-06-02', runtime: undefined, episode_run_time: [],
-    last_episode_to_air: { runtime: 93 }, vote_count: 10, vote_average: 8.6,
+    ...{ last_episode_to_air: { runtime: 93 } }, vote_count: 10, vote_average: 8.6,
     created_by: [person(1, 'David Simon')],
     aggregate_credits: {
       cast: [{ ...person(2, 'Dominic West'), roles: [{ character: 'Jimmy McNulty' }], order: 0 }],
@@ -50,7 +50,7 @@ test('reads a series: aggregate credits, creator, tv keywords, last episode runt
   })
   assert.equal(title.id, 'tv/1438')
   assert.equal(title.year, 2002)
-  assert.equal(title.runtime, 93)
+  assert.equal(title.runtime, null)
   assert.deepEqual(title.keywords, [{ id: 5, name: 'baltimore' }])
   assert.deepEqual(title.credits.map(c => [c.person.name, c.role, c.character]), [
     ['Dominic West', 'actor', 'Jimmy McNulty'], ['David Simon', 'creator', null], ['Ernest Dickerson', 'director', null],
@@ -60,7 +60,7 @@ test('reads a series: aggregate credits, creator, tv keywords, last episode runt
 test('keeps free and paid services apart, and reads only the UK', () => {
   const title = parseTitle('movie', film(1, 'Children of Men', {}, {
     'watch/providers': { results: {
-      GB: { link: 'x', flatrate: [{ provider_name: 'Netflix' }], free: [{ provider_name: 'BBC iPlayer' }], rent: [{ provider_name: 'Apple TV' }] },
+      GB: { link: 'x', flatrate: [{ provider_name: 'Netflix' }, { provider_name: 'BBC iPlayer' }], free: [{ provider_name: 'BBC iPlayer' }], rent: [{ provider_name: 'Apple TV' }] },
       US: { flatrate: [{ provider_name: 'Hulu' }] },
     } },
   }))

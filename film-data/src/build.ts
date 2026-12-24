@@ -2,6 +2,7 @@ import { mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs'
 import { createDb, titleSaver } from './db.ts'
 import { APPEND, parseTitle, type Kind, type RawTitle, type TitleId } from './parse.ts'
 import { writeReport } from './report.ts'
+import { addSearch } from './search.ts'
 import { pool, Tmdb } from './tmdb.ts'
 import { findTitle, readWatchlist } from './watchlist.ts'
 
@@ -96,6 +97,7 @@ if (failed.length > attempted.size * MAX_FAILED_SHARE) {
 const setMeta = db.prepare('INSERT INTO meta (key, value) VALUES (?, ?)')
 setMeta.run('built_at', new Date().toISOString())
 setMeta.run('source', 'TMDb (themoviedb.org); where to watch by JustWatch')
+addSearch(db)
 db.exec('ANALYZE; VACUUM')
 
 const report = writeReport(db, {

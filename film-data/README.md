@@ -35,7 +35,9 @@ npm run path -- "Interstellar" "L.A. Confidential"
 
 1. **Pass 1** takes the most-voted titles on TMDb: 10,000 films and 1,000 series.
 2. **Pass 2** adds every watchlist title pass 1 missed, then the other films by the watchlist's directors.
-3. **The report** lists what is missing, which titles are dead ends, and anything on the watchlist to check.
+3. **A search index** covers every title and person, ignoring accents, dots and hyphens. To add it to a
+   `films.db` that is already built, run `npm run index`.
+4. **The report** lists what is missing, which titles are dead ends, and anything on the watchlist to check.
 
 The schema, with the reason for each table, is in `schema.sql`.
 
@@ -54,4 +56,4 @@ The schema, with the reason for each table, is in `schema.sql`.
 - `watchlist.json` was made from the Google Sheet once. New rows in the sheet do not reach it yet.
 - Where to watch is UK only.
 - Crew is limited to the main roles (see `ROLE_BY_JOB` in `src/parse.ts`), and series keep their top 50 cast.
-- Nothing runs this on a schedule yet, and the website still uses the old `films.json`.
+- Nothing runs this on a schedule yet. `film-web/` reads the result; the live website still uses the old `films.json`.

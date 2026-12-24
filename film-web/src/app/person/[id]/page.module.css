@@ -1,0 +1,32 @@
+.header {
+  display: flex;
+  align-items: end;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.photo {
+  flex: none;
+  width: clamp(5.5rem, 20vw, 10rem);
+}
+
+.count {
+  margin-top: 0.75rem;
+  color: var(--dim);
+}
+
+.onList {
+  color: var(--mark);
+}
+
+.group {
+  margin-top: 3rem;
+}
+
+.group h2 {
+  margin-bottom: 1rem;
+}
+
+.group h2 span {
+  color: var(--dim);
+  font-weight: 400;
+}

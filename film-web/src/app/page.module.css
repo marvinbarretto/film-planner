@@ -1,0 +1,68 @@
+.heading {
+  margin-bottom: 2rem;
+}
+
+.heading p {
+  margin-top: 0.75rem;
+  color: var(--dim);
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.results > section {
+  flex: 3 1 30rem;
+  min-width: 0;
+}
+
+.results > .people {
+  flex: 1 1 16rem;
+}
+
+.results h2 {
+  margin-bottom: 1rem;
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.375rem 0;
+  text-decoration: none;
+}
+
+.person:hover .personName {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.photo {
+  flex: none;
+  width: 3rem;
+}
+
+.personName,
+.knownFor {
+  display: block;
+  line-height: 1.25;
+}
+
+.personName {
+  font-weight: 600;
+}
+
+.knownFor {
+  color: var(--dim);
+  font-size: 0.9375rem;
+}
