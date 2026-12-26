@@ -1328,31 +1328,5 @@
       ]
     }
   ],
-  "pending": [
-    {
-      "sheetTitle": "Levellers",
-      "candidates": [
-        {
-          "kind": "movie",
-          "title": "A Curious Life",
-          "year": 2015
-        }
-      ]
-    },
-    {
-      "sheetTitle": "Next Goal Wins",
-      "candidates": [
-        {
-          "kind": "movie",
-          "title": "Next Goal Wins",
-          "year": 2014
-        },
-        {
-          "kind": "movie",
-          "title": "Next Goal Wins",
-          "year": 2023
-        }
-      ]
-    }
-  ]
+  "pending": []
 }
