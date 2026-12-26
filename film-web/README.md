@@ -4,7 +4,7 @@ The film graph as a website: search for a title, open it, tap anyone in the cred
 
 ## Run it
 
-Needs Node 22.18 or later, and the film graph at `../film-data/out/films.db`. Build that with
+Needs Node 24, and the film graph at `../film-data/out/films.db`. Build that with
 [film-data](../film-data/README.md), or copy in one you already have. To keep it elsewhere, set `FILMS_DB`.
 
 ```bash
@@ -18,6 +18,22 @@ npm run dev
 Then open http://localhost:3000. After replacing `films.db`, restart the server: it keeps the old file open.
 
 `npm run dev` checks and compiles as it goes, so it is slower. `npm run build` then `npm start` shows the real speed.
+
+## Put it on Vercel
+
+`films.db` ships inside the site, since nothing writes to it. It isn't in git, so a deploy from a GitHub push would have
+no data: build here and upload the result. Leave the Vercel project unconnected to GitHub.
+
+```bash
+mkdir -p data && cp ../film-data/out/films.db data/
+rm -f .env.local
+npx vercel@latest build && npx vercel@latest deploy --prebuilt --target=preview
+```
+
+- **`FILMS_DB` is set to `data/films.db`** in the Vercel project, for preview and production.
+- **`.env.local` goes first** because the Vercel CLI writes a login token there, and the build would ship it.
+- **Every address needs a Vercel login for now.** To open the site to everyone, change Deployment Protection in the
+  project settings to Standard, then deploy with `--prod`.
 
 ## Where things are, next to Angular
 
